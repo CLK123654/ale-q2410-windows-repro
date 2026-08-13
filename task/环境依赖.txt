@@ -1,0 +1,11 @@
+操作系统： Windows11。
+
+主软件： MATLABR2025b。
+
+代码执行依赖： BaseMATLAB，使用readtable、jsondecode、table和writetable处理CSV、JSON及结果表。文件编码为UTF-8。
+
+CPU与GPU： 有限时域反向递推、历史路径排程和贪心对照使用CPU，不使用GPU。
+
+磁盘： 工作目录需要容纳输入材料、MATLAB程序、全状态策略、路径排程和成本对照。
+
+超时： 求解和结果整理应在发布前评审时段内完成，并按cache_dispatch_contract.json中的并列规则稳定选出动作。
